@@ -1,0 +1,140 @@
+export const mockMatches = [
+  {
+    id: 1,
+    homeTeam: 'Manchester United',
+    awayTeam: 'Liverpool',
+    league: 'Premier League',
+    dateTime: '2024-01-15T15:30:00Z',
+    status: 'upcoming',
+    predictedWinner: 'Liverpool',
+    confidence: 73,
+    homeForm: ['W', 'L', 'W', 'D', 'W'],
+    awayForm: ['W', 'W', 'L', 'W', 'W'],
+    averageGoals: '2.8',
+    keyInsights: 'Liverpool\'s recent form and away record favor them despite United\'s home advantage.',
+    momentumScore: 0,
+    homeScore: null,
+    awayScore: null,
+    minute: null
+  },
+  {
+    id: 2,
+    homeTeam: 'Real Madrid',
+    awayTeam: 'Barcelona',
+    league: 'La Liga',
+    dateTime: '2024-01-15T20:00:00Z',
+    status: 'live',
+    predictedWinner: 'Real Madrid',
+    confidence: 68,
+    homeForm: ['W', 'W', 'D', 'W', 'W'],
+    awayForm: ['W', 'L', 'W', 'W', 'D'],
+    averageGoals: '3.2',
+    keyInsights: 'El Clasico promises goals with both teams in excellent attacking form.',
+    momentumScore: 76,
+    homeScore: 2,
+    awayScore: 1,
+    minute: 67
+  },
+  {
+    id: 3,
+    homeTeam: 'Bayern Munich',
+    awayTeam: 'Borussia Dortmund',
+    league: 'Bundesliga',
+    dateTime: '2024-01-16T17:30:00Z',
+    status: 'upcoming',
+    predictedWinner: 'Bayern Munich',
+    confidence: 81,
+    homeForm: ['W', 'W', 'W', 'W', 'D'],
+    awayForm: ['L', 'W', 'W', 'L', 'W'],
+    averageGoals: '3.5',
+    keyInsights: 'Bayern\'s superior squad depth and home record make them strong favorites.',
+    momentumScore: 0,
+    homeScore: null,
+    awayScore: null,
+    minute: null
+  },
+  {
+    id: 4,
+    homeTeam: 'AC Milan',
+    awayTeam: 'Juventus',
+    league: 'Serie A',
+    dateTime: '2024-01-15T19:45:00Z',
+    status: 'live',
+    predictedWinner: 'AC Milan',
+    confidence: 59,
+    homeForm: ['W', 'D', 'W', 'L', 'W'],
+    awayForm: ['D', 'W', 'W', 'D', 'L'],
+    averageGoals: '2.1',
+    keyInsights: 'A tight affair expected with Milan\'s home advantage being the deciding factor.',
+    momentumScore: 43,
+    homeScore: 0,
+    awayScore: 0,
+    minute: 23
+  },
+  {
+    id: 5,
+    homeTeam: 'Paris Saint-Germain',
+    awayTeam: 'Marseille',
+    league: 'Ligue 1',
+    dateTime: '2024-01-17T21:00:00Z',
+    status: 'upcoming',
+    predictedWinner: 'Paris Saint-Germain',
+    confidence: 89,
+    homeForm: ['W', 'W', 'W', 'W', 'W'],
+    awayForm: ['L', 'D', 'W', 'L', 'D'],
+    averageGoals: '2.9',
+    keyInsights: 'PSG\'s star-studded lineup and perfect recent form make them overwhelming favorites.',
+    momentumScore: 0,
+    homeScore: null,
+    awayScore: null,
+    minute: null
+  }
+]
+
+export const mockNews = [
+  {
+    id: 1,
+    title: 'Liverpool\'s Tactical Evolution Under New Management',
+    summary: 'An in-depth analysis of how Liverpool\'s playing style has adapted this season with new strategic approaches.',
+    source: 'FootyAnalytics',
+    timeAgo: '2 hours ago',
+    tags: ['Liverpool', 'Tactics', 'Premier League'],
+    image: null
+  },
+  {
+    id: 2,
+    title: 'Transfer Window Roundup: January\'s Biggest Moves',
+    summary: 'A comprehensive look at the most significant transfers and rumors shaping the January transfer window.',
+    source: 'Transfer Central',
+    timeAgo: '5 hours ago',
+    tags: ['Transfers', 'Manchester United', 'Barcelona'],
+    image: null
+  },
+  {
+    id: 3,
+    title: 'Champions League Quarter-Final Predictions',
+    summary: 'AI-powered analysis predicts the outcomes for the upcoming Champions League quarter-final matches.',
+    source: 'AI Sports',
+    timeAgo: '1 day ago',
+    tags: ['Champions League', 'Predictions', 'Real Madrid'],
+    image: null
+  },
+  {
+    id: 4,
+    title: 'Rising Stars: Young Players to Watch This Season',
+    summary: 'Spotlight on the most promising young talents making waves across Europe\'s top leagues.',
+    source: 'Youth Watch',
+    timeAgo: '2 days ago',
+    tags: ['Youth', 'Bundesliga', 'Premier League'],
+    image: null
+  },
+  {
+    id: 5,
+    title: 'El Clasico Preview: Key Battles to Watch',
+    summary: 'Breaking down the individual matchups that could decide the outcome of the next El Clasico.',
+    source: 'La Liga Insider',
+    timeAgo: '3 hours ago',
+    tags: ['Real Madrid', 'Barcelona', 'La Liga', 'El Clasico'],
+    image: null
+  }
+]
